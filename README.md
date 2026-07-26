@@ -1,5 +1,15 @@
 # ddev-puppeteer
 
+**This repo is being superseded.** The manual technique below has been
+systematized into a `perf/` benchmark harness in
+[ddev/ddev](https://github.com/ddev/ddev) itself, wired into the same
+Buildkite/GitHub Actions fleet that already runs correctness tests across
+platforms and Docker providers (Docker Desktop, Colima, OrbStack, Rancher
+Desktop, Podman, WSL2), on a nightly schedule instead of a one-off manual run.
+See `perf/README.md` in that repo for the current benchmark battery and
+historical results dashboard. This repo will be archived once that harness
+has been validated in CI; until then it's kept as-is for reference.
+
 Simple Puppeteer script for measuring DDEV performance.
 
 This tries to use a DDEV Drupal 11 project as a measure of performance using a web install of the `demo_umami` profile.
